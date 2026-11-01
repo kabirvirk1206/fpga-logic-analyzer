@@ -1,0 +1,18 @@
+# Quartus
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.done
+# cocotb / Icarus
+sim_build/
+results.xml
+*.vcd
+*.fst
+__pycache__/
+.DS_Store
+Thumbs.db
